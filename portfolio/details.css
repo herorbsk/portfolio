@@ -1,0 +1,33 @@
+.subhead{margin:48px 0 20px;font-size:25px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;display:flex;align-items:center;gap:20px;padding:22px 4px;list-style:none;font-weight:700;font-size:18px;line-height:1.4;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary span{flex:1}
+summary svg{color:var(--mint)}
+summary svg:last-child{color:#9ebacd;transition:transform .2s}
+details[open] summary svg:last-child{transform:rotate(180deg)}
+summary:hover,details[open] summary{color:var(--mint)}
+summary em{display:block;font-size:14px;font-style:normal;font-weight:500;color:var(--gray);margin-top:5px;letter-spacing:0}
+.notes{margin:0 44px 24px;display:grid;grid-template-columns:130px 1fr;gap:12px;max-width:880px}
+.notes p,.tool p{margin:0}
+#tools h2{margin-bottom:12px}
+.tool-summary{margin-top:30px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;background:#0c1623}
+.tool-summary>div{padding:26px}
+.tool-summary p{font-size:14px;line-height:1.8;margin-top:10px}
+summary b{font:14px Consolas,monospace;color:#adc3d7;background:#172635;padding:4px 9px;border-radius:6px}
+.tool-list{padding:0 24px;background:#0c1623;border-radius:12px;margin-bottom:20px}
+.tool{display:grid;grid-template-columns:1fr 140px 20%;align-items:center;gap:20px;padding:20px 0;color:var(--gray);font-size:14px}
+.tool+.tool{border-top:1px solid var(--line)}
+.tool span{color:#c3d9ee}
+h4{margin:0 0 3px;color:#eef6ff;font-size:17px}
+.usage{font:13px Consolas,monospace;color:var(--mint)}
+progress{display:block;appearance:none;border:0;border-radius:8px;background:#213344;height:5px;width:100%;margin-top:8px;overflow:hidden}
+progress::-webkit-progress-bar{background:#213344}
+progress::-webkit-progress-value{background:var(--mint)}
+progress::-moz-progress-bar{background:var(--mint)}
+.collab{margin-top:22px;color:var(--gray);font-size:14px}
+.collab a{color:#e6f4ff}
+.collab a:hover{color:var(--mint)}
+@media(max-width:960px){nav{gap:15px}.tool-summary>div{padding:16px}}
+@media(max-width:760px){.tool-summary{grid-template-columns:1fr}.tool{grid-template-columns:1fr 1fr;gap:12px}.tool>div:first-child{grid-column:1/-1}.tool-list{padding:0 14px}.notes{margin:0 0 24px;display:block}.notes p{margin:4px 0 16px}summary{gap:12px;font-size:16px;padding:19px 0}summary em{font-size:13px}.subhead{font-size:21px}.collab{font-size:12px}nav{gap:24px}}
