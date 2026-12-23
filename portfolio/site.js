@@ -15,7 +15,7 @@ function highlight(){
 }
 highlight();addEventListener('scroll',highlight,{passive:true})
 const cases=[
-['Exposed data can be difficult to spot in large volumes of unstructured information. I wanted to identify signals that warrant an analyst’s attention.','I built a dark web monitoring system that uses machine learning to identify potential organizational data leaks and signs of insider threats.','A monitoring tool that flags potential exposures for review. A match is a lead for investigation, not proof of an incident.'],
+['Exposed data can be difficult to spot in large volumes of unstructured information. I wanted to identify signals that warrant an analyst’s attention.','I rebuilt this as an offline Python demo. A supervised text classifier and organization-name matches prioritize local notes for analyst review. The bundled demo uses fictional data and does not collect live data.','A monitoring tool that flags potential exposures for review. A match is a lead for investigation, not proof of an incident.'],
 ['Security teams need a consistent way to compare risks and explain which issues deserve attention first.','I calculated risks for an information security management system (ISMS) and organized the findings in line with ISO 27001.','A risk register that brings the assessments together so teams can compare risks and plan their response.']]
 const modal=$('dialog')
 document.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>{
